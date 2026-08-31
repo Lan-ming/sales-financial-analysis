@@ -8,7 +8,7 @@ plt.rcParams['font.sans-serif'] = ['SimHei', 'Microsoft YaHei', 'Noto Sans CJK S
 plt.rcParams['axes.unicode_minus'] = False
 
 # 读取数据
-DATA_FILE = r"D:\我的项目\项目一 数据集\sales_data.csv"   # 数据文件（相对路径，放在项目根目录下的 data/ 里）
+DATA_FILE = r"D:\我的项目\项目一 数据集\sales_data.csv"   # 数据文件
 EXCEL_FILE = r"D:\我的项目\项目一\financial_report.xlsx"   # Excel 报表输出位置
 
 df = pd.read_csv(DATA_FILE)
